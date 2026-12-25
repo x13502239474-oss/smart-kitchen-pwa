@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8622C" />
+      <stop offset="100%" stop-color="#C94516" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <!-- Warm ceramic dial ring -->
+  <circle cx="256" cy="264" r="150" fill="#FAF7F2" />
+  <circle cx="256" cy="264" r="124" fill="none" stroke="#E7DFD3" stroke-width="10" stroke-dasharray="14 10" />
+  <!-- Minimal cooking pot / lid + warm flame -->
+  <path d="M 164 268 H 348 V 296 C 348 334 316 364 278 364 H 234 C 196 364 164 334 164 296 Z" fill="#241F1B" />
+  <rect x="148" y="256" width="216" height="22" rx="11" fill="#E25822" />
+  <path d="M 222 256 C 222 232 238 220 256 220 C 274 220 290 232 290 256" fill="none" stroke="#241F1B" stroke-width="14" stroke-linecap="round" />
+  <!-- Rising aromatic steam lines -->
+  <path d="M 212 198 Q 204 172 216 152" fill="none" stroke="#E25822" stroke-width="12" stroke-linecap="round" />
+  <path d="M 256 190 Q 248 160 260 138" fill="none" stroke="#E25822" stroke-width="12" stroke-linecap="round" />
+  <path d="M 300 198 Q 292 172 304 152" fill="none" stroke="#E25822" stroke-width="12" stroke-linecap="round" />
+</svg>

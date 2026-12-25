@@ -1,0 +1,7 @@
+/.github/ @owner
+/.claude/ @owner
+/scripts/check.sh @owner
+/tests/acceptance/ @owner
+/REVIEW.md @owner
+/package.json @owner
+/tsconfig.json @owner
